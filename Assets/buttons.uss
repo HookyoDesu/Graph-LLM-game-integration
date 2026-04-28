@@ -1,0 +1,6 @@
+:root {
+}
+
+.unity-button:active {
+    background-color: rgb(94, 94, 94);
+}

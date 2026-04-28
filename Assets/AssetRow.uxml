@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="Item" style="flex-grow: 1; flex-direction: row; height: 50px; border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom-right-radius: 5px; border-bottom-left-radius: 5px;">
+        <ui:Label text="BTC" name="AssetName" style="color: rgb(255, 255, 255); -unity-text-outline-width: 0; -unity-font-style: bold;"/>
+        <ui:Label text="$68,000" name="AssetPrice" style="color: rgb(255, 255, 255); -unity-font-style: bold;"/>
+        <ui:Label text="+2%" name="AssetPercent" style="color: rgb(2, 188, 0); -unity-font-style: bold;"/>
+    </ui:VisualElement>
+</ui:UXML>

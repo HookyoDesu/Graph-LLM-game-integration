@@ -1,0 +1,23 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/buttons.uss?fileID=7433441132597879392&amp;guid=3dc298a1caa62e1468d80f3e1cfbafdb&amp;type=3#buttons"/>
+    <ui:VisualElement name="MainContainer" style="flex-grow: 1; flex-direction: row; background-color: rgb(24, 26, 32);">
+        <ui:VisualElement name="LeftPanel" style="flex-grow: 1;">
+            <ui:ListView name="CryptoList" picking-mode="Ignore"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="CenterPanel" style="flex-grow: 3;">
+            <ui:VisualElement name="ChartContainer" style="flex-grow: 1; margin-top: 20px; margin-right: 20px; margin-bottom: 20px; margin-left: 20px; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; border-left-color: rgb(34, 37, 46); border-right-color: rgb(34, 37, 46); border-top-color: rgb(34, 37, 46); border-bottom-color: rgb(34, 37, 46); -unity-font-style: bold;">
+                <ui:Label text="Уведомление" name="InfoLabel" style="display: none; -unity-font-style: bold; border-top-left-radius: 4px; border-top-right-radius: 4px; border-bottom-right-radius: 4px; border-bottom-left-radius: 4px; flex-direction: column; background-position-y: center; background-position-x: center; color: rgb(255, 255, 255); -unity-text-align: middle-center; background-color: rgb(111, 111, 111); -unity-background-scale-mode: stretch-to-fill; background-repeat: no-repeat no-repeat; -unity-slice-type: sliced; visibility: visible; overflow: visible; position: absolute; top: 10px; left: 50%; right: auto; translate: -50% 0;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="RightPanel" style="flex-grow: 1; background-color: rgb(32, 38, 48); padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px; flex-direction: column; -unity-font-style: normal;">
+            <ui:Label text="Баланс: $10,000" name="BalanceLabel" style="color: rgb(234, 236, 239); border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold;"/>
+            <ui:Button text="Купить" name="BuyButton" view-data-key="" style="background-color: rgb(46, 189, 133); border-top-left-radius: 4px; border-top-right-radius: 4px; border-bottom-right-radius: 4px; border-bottom-left-radius: 4px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold;"/>
+            <ui:Button text="Продать" name="SellButton" view-data-key="" style="background-color: rgb(246, 70, 93); border-top-left-radius: 4px; border-top-right-radius: 4px; border-bottom-right-radius: 4px; border-bottom-left-radius: 4px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold; justify-content: flex-start;"/>
+            <ui:Button text="Портфолио" name="PortfolioBtn" style="border-top-left-radius: 4px; border-top-right-radius: 4px; border-bottom-right-radius: 4px; border-bottom-left-radius: 4px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; -unity-font-style: bold; background-color: rgb(238, 204, 0);"/>
+            <ui:VisualElement name="PortfolioContainer" style="flex-grow: 1; position: absolute; height: 695px; width: 334px; left: 10px; top: 123px; display: none; -unity-font-style: bold;">
+                <ui:Button text="Закрыть" name="ClosePortfolio" style="display: flex; background-color: rgb(149, 149, 149); border-top-left-radius: 4px; border-top-right-radius: 4px; border-bottom-right-radius: 4px; border-bottom-left-radius: 4px; border-top-width: 0; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; width: 92%;"/>
+                <ui:ListView name="PortfolioList" fixed-item-height="50" style="justify-content: flex-start; flex-direction: column; flex-grow: 1; flex-shrink: 0; width: 92%;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
